@@ -1,0 +1,41 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+.title {
+    font-size: 60px;
+    color: #009539;
+    margin-top: 40px;
+}
+.year {
+    font-size: 120px;
+    color: #009539;
+    margin-top: -10px;
+}
+.gear {
+    position: absolute;
+    width: 350px;
+    opacity: 0.9;
+    z-index: -1;
+}
+.gear-left { left: 0; top: 250px; }
+.gear-right { right: 0; top: 250px; }
+.countdown {
+    margin-top: 260px;
+    font-size: 45px;
+    font-weight: bold;
+    color: #009539;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.countdown label {
+    font-size: 18px;
+    display: block;
+}
+.logo img {
+    width: 180px;
+    margin-top: 40px;
+}
